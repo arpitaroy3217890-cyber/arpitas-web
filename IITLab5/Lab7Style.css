@@ -1,0 +1,20 @@
+.orderbox {
+    margin: 5px;
+     border: 1px solid black;
+    padding: 5px; 
+    overflow: auto;
+}
+.orderbox img {
+    width: 200px;
+    float: left;
+    margin-right: 10px;
+} 
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding-left: 10px;
+    padding-right: 10px;
+}

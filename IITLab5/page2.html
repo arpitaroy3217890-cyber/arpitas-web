@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page 2</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+
+    <div id="header">
+        <h1>Fruit Shop</h1>
+    </div>
+
+    <div id="navbar">
+        <ul>
+            <li><a href="page1.html">Home</a></li>
+            <li><a href="page2.html">Order Fruits</a></li>
+        </ul>
+    </div>
+
+    <div id = "maincontainer">
+        <div id="main">
+
+            <h2>Order Fruits</h2>
+
+            <form action="processOrder.php" method="get">
+
+            <fieldset>
+                <legend>Customer Details</legend>
+
+                <label for="customerName">Name:</label>
+                <input type="text" id="customerName" name="customerName" required><br><br>
+
+                <label for="address">Address:</label>
+                <input type="text" id="address" name="address" required><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Order Details</legend>
+
+                <label for="fruit">Fruit:</label>
+                <select id="fruit" name="fruit" required>
+                <option value="apple">Apple</option>
+                <option value="banana">Lemon</option>
+                <option value="orange">Orange</option>
+                </select><br><br>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" required><br><br>
+
+                <label for="couponCode">Coupon Code:</label>
+                <input type="text" id="couponCode" name="couponCode"><br><br>
+            </fieldset>
+
+            <input type="submit" value="Submit Order">
+
+            </form>
+        </div>
+        <div id="sidebar">
+            This is the sidebar content. Put anything you want here.
+        </div>
+    </div>
+</body>
+</html>
